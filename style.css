@@ -32,7 +32,9 @@ nav a:hover{color:var(--lime)}
 .grid a{display:block;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink);font-family:'Poppins',sans-serif;font-size:15px}
 .grid a small{display:block;color:var(--muted);font-size:12px}
 .grid a:hover{border-color:var(--lime)}
+.grid a svg{display:block;width:34px;height:34px;margin:0 auto 8px}
 .pill{display:inline-block;background:var(--lime);color:#141414;border-radius:999px;padding:6px 16px;font-family:'Poppins',sans-serif;font-weight:700;font-size:14px}
+a.pill{color:#141414;text-decoration:none}
 section.doc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px clamp(18px,4vw,40px);margin:20px 0 40px}
 section.doc h1{font-family:'Poppins',sans-serif;font-size:30px;margin:0 0 4px}
 section.doc h2{font-family:'Poppins',sans-serif;font-size:19px;margin:28px 0 6px;color:var(--cream)}
